@@ -1,0 +1,23 @@
+:root {
+  /* Colors */
+  --bg-color: #0b0b0f;
+  --bg-color-secondary: #1a1a2e;
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --accent-pink: #ff4da6;
+  --accent-purple: #9b51e0;
+  --accent-gradient: linear-gradient(135deg, var(--accent-pink) 0%, var(--accent-purple) 100%);
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  
+  /* Fonts */
+  /* Using system fonts fallback for now, assuming Import in global.css or index.html */
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  /* Spacing & Layout */
+  --container-width: 1200px;
+  --nav-height: 80px;
+}
